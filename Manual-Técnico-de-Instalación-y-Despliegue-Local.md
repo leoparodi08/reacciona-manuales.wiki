@@ -1,5 +1,5 @@
 # Manual Técnico de Instalación y Despliegue Local ⚙️
-**Proyecto: Reacciona**
+**Plataforma Educativa Reacciona**
 
 ## 1. Introducción
 Este documento detalla los pasos técnicos necesarios para desplegar la plataforma **Reacciona** en un entorno local. Se cubren los tres componentes principales de la arquitectura: Base de Datos (PostgreSQL), Backend (Spring Boot) y Frontend (Next.js).
