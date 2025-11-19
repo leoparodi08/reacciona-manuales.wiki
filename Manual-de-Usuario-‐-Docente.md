@@ -1,4 +1,4 @@
-# Manual de Usuario - Perfil Docente 🍎
+# Manual de Usuario - Perfil Docente
 **Plataforma Educativa Reacciona**
 
 ## 1. Introducción
