@@ -43,7 +43,7 @@ Para habilitar a un docente:
 
 ## 4. Gestión de Grupos y Clases 🏫
 
-Para que los docentes puedan trabajar, primero debés crear los espacios de trabajo (Clases)[cite: 23, 25].
+Para que los docentes puedan trabajar, primero debés crear los espacios de trabajo (Clases).
 
 ### 4.1. Crear un Nuevo Grupo
 1.  Seleccioná la opción **"Crear Grupo/Clase"**.
