@@ -1,4 +1,5 @@
 **Proyecto:** Reacciona
+
 **Arquitectura:** Microservicios en EC2 con Balanceo de Carga (ALB)
 
 ---
