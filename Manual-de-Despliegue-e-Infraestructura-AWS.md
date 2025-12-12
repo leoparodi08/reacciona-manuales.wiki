@@ -209,7 +209,7 @@ Ahora que tenemos los DNS de los balanceadores, actualizamos las aplicaciones pa
     sudo systemctl restart reacciona
     ```
 
-### 5.3. Hardening (Seguridad de Grupos)
+### 5.3. Grupos de Seguridad
 
 Para evitar que se salten los balanceadores:
 
